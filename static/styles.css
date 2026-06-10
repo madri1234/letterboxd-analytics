@@ -1,0 +1,211 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #14181c;
+    color: white;
+    font-family: 'Inter', sans-serif;
+}
+
+/* Navbar */
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 20px 80px;
+
+    background: #111417;
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: 700;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    margin-left: 25px;
+}
+
+/* Hero */
+
+.hero {
+    text-align: center;
+
+    padding: 80px 20px;
+}
+
+.hero h1 {
+    font-size: 3rem;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    color: #a0a0a0;
+    max-width: 700px;
+    margin: auto;
+}
+
+.search-box {
+    margin-top: 35px;
+}
+
+.search-box input {
+    width: 350px;
+
+    padding: 14px;
+
+    border: none;
+
+    border-radius: 10px;
+}
+
+.search-box button {
+
+    padding: 14px 25px;
+
+    border: none;
+
+    border-radius: 10px;
+
+    background: #00e054;
+
+    font-weight: bold;
+
+    margin-left: 10px;
+
+    cursor: pointer;
+}
+
+/* Stats */
+
+.stats {
+
+    display: grid;
+
+    grid-template-columns: repeat(4, 1fr);
+
+    gap: 20px;
+
+    padding: 0 80px;
+}
+
+.card {
+
+    background: #202830;
+
+    padding: 25px;
+
+    border-radius: 15px;
+
+    text-align: center;
+}
+
+.card h2 {
+
+    color: #00e054;
+
+    margin-bottom: 10px;
+}
+
+/* Charts */
+
+.dashboard {
+
+    display: grid;
+
+    grid-template-columns: 1fr 1fr;
+
+    gap: 20px;
+
+    padding: 60px 80px;
+}
+
+.chart-card {
+
+    background: #202830;
+
+    padding: 25px;
+
+    border-radius: 15px;
+}
+
+.chart-placeholder {
+
+    height: 300px;
+
+    margin-top: 20px;
+
+    border: 2px dashed #444;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+}
+
+/* Posters */
+
+.posters {
+
+    padding: 20px 80px;
+}
+
+.poster-grid {
+
+    margin-top: 20px;
+
+    display: grid;
+
+    grid-template-columns: repeat(6, 1fr);
+
+    gap: 15px;
+}
+
+.poster {
+
+    height: 250px;
+
+    background: #2e3843;
+
+    border-radius: 10px;
+
+    transition: .3s;
+}
+
+.poster:hover {
+
+    transform: scale(1.05);
+}
+
+/* Personality */
+
+.personality {
+
+    padding: 60px 80px;
+}
+
+.personality-card {
+
+    background: #202830;
+
+    padding: 30px;
+
+    margin-top: 20px;
+
+    border-radius: 15px;
+}
+
+.personality-card h3 {
+
+    color: #ff8000;
+
+    margin-bottom: 15px;
+}

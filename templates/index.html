@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Letterboxd Analytics</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <nav>
+        <div class="logo">🎬 Letterboxd Analytics</div>
+    </nav>
+
+    <section class="hero">
+
+        <h1>Discover Your Film Personality</h1>
+
+        <p>Enter your Letterboxd username to analyze your watch history</p>
+
+        <!-- ✅ IMPORTANT: THIS FORM TRIGGERS FLASK -->
+        <form method="POST" class="search-box">
+
+            <input
+                type="text"
+                name="username"
+                placeholder="Enter Letterboxd Username"
+                required>
+
+            <button type="submit">
+                Analyze
+            </button>
+
+        </form>
+
+    </section>
+
+    <!-- RESULTS -->
+    <section class="stats">
+
+        <div class="card">
+            <h2>{{ total_movies if total_movies else 0 }}</h2>
+            <p>Movies Watched</p>
+        </div>
+
+    </section>
+
+</body>
+
+</html>
